@@ -2,3 +2,11 @@ node_modules
 dist
 assets-src
 *.zip
+
+# Segreti: chiavi API e variabili d'ambiente non vanno mai su GitHub
+.env
+.env.*
+!.env.example
+*.pem
+.vercel
+.DS_Store
